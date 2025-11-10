@@ -1,0 +1,7 @@
+<ul>
+  @for (todo of todos(); track todo.id) {
+  <li><app-todo-item [todo]="todo" /></li>
+  } @empty {
+  <li>No todos yet. Add one above.</li>
+  }
+</ul>

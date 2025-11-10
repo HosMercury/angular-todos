@@ -1,0 +1,9 @@
+<div>
+  <p>{{ todo().text }}</p>
+
+  <button (click)="removeTodo()">Delete</button>
+
+  <button (click)="toggleCompleted()">
+    {{ todo().completed ? "uncomplete" : "complete" }}
+  </button>
+</div>

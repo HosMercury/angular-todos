@@ -1,0 +1,11 @@
+<app-todo-items />
+
+<br />
+Add Todo :
+<input
+  #todo
+  type="text"
+  [value]="newTodo()"
+  (input)="newTodo.set(todo.value)"
+  (keyup.enter)="addTodo()"
+/>
